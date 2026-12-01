@@ -1,5 +1,8 @@
 # LeetCode + GitHub Heatmap Widget for macOS
 
+<img width="600" height="476" alt="image" src="https://github.com/user-attachments/assets/bb0eba01-e4ba-4e97-8fa6-d359d49614b3" />
+
+
 A desktop widget for [Übersicht](https://tracesof.net/uebersicht/) that shows your **LeetCode** and **GitHub** activity side by side on your Mac desktop.
 
 - Each day is one square, split in two: **green (left) = LeetCode**, **blue (right) = GitHub**
